@@ -45,4 +45,4 @@ Usage: git clone https://github.com/YangBioinformatics/Maize-Pan-genome.git
 Shiping Yang (shi_ping_yang@163.com) and Yijie Wang (yijiewang0101@163.com)
 
 # Citation
-If you use this pipeline in your work, please citate our paper (In preparing)
+If you use this pipeline in your work, please citate our paper: A pan-genome of maize provides genetic insights into drought resistance. Nature Genetics. 2025, https://doi.org/10.1038/s41588-025-02378-w. 
